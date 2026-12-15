@@ -1,0 +1,5 @@
+# InRealm Parcel Prim Counter Configuration Notecard
+# 将此 Notecard 命名为 inrealm_prim_counter_config 放入每块地的 Prim Counter 物体中
+API_BASE=https://your-rental-api.example.com
+SHARED_SECRET=dev-sl-shared-secret
+SCAN_INTERVAL=15.0

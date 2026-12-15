@@ -1,0 +1,50 @@
+# ============================================================================
+# InRealm All-in-One Skybox Hub (Sensor + Rezzer + Security) Configuration
+# 将此 Notecard 命名为 inrealm_skybox_hub_config 放入三合一控制台 Prim 中
+# ============================================================================
+
+# --- 1. Sensor (精确 3D AABB Skybox 范围感应) ---
+# 半长/半宽/半高（米），例如 <24.0, 24.0, 15.0> = 48m x 48m x 30m 立方体
+BOX_HALF_SIZE=<24.0, 24.0, 15.0>
+# 感应中心相对本物体的偏移（米）
+BOX_CENTER_OFFSET=<0.0, 0.0, 5.0>
+# 感应与安保扫描间隔（秒，建议 3.0 ~ 5.0）
+SCAN_INTERVAL=4.0
+# 无人后延迟 Derezz 缓冲时间（秒）
+DEREZ_DELAY=30.0
+# 是否开启自动感应 Rez/Derez（1=开启，0=手动）
+AUTO_REZ_MODE=1
+# 是否仅当“授权人员”在场时才 Rez 场景（1=仅授权人员触发，0=任何人触发）
+REZ_FOR_AUTHORIZED_ONLY=1
+
+# --- 2. Rezzer (多场景生成与 InRealm2 云端配套联动) ---
+REZ_OFFSET=<0.0, 0.0, 0.5>
+REZ_ROT_DEG=<0.0, 0.0, 0.0>
+DEFAULT_SCENE=
+# InRealm2 后端地址与 Gateway Token（留空则纯本地运行）
+INREALM_API_BASE=
+INREALM_GATEWAY_TOKEN=
+INREALM_BINDING_ID=0
+SYNC_INTERVAL=15.0
+AUTO_TOGGLE_BINDING=0
+
+# --- 3. Security (安保球与 RentalBox 租客白名单联动) ---
+# 是否开启安保拦截（1=开启，0=关闭）
+SECURITY_ENABLED=1
+# 驱离方式：teleport_home（遣返回家）| eject（踢出地块）| warn_only（仅警告）
+SECURITY_ACTION=teleport_home
+# 驱离前的警告倒计时（秒）
+SECURITY_WARN_SECONDS=15
+# 是否自动放行同组群成员（1=放行，0=不放行）
+ALLOW_GROUP=0
+# 静态白名单 UUID（多个用英文逗号分隔）
+STATIC_WHITELIST=
+
+# RentalBox 后端联动（可选：填入后自动同步主租客与合租人进安保白名单和菜单权限）
+RENTAL_API_BASE=
+RENTAL_UNIT_CODE=
+RENTAL_SHARED_SECRET=
+
+# --- 4. Vertical Self-Replication (批量垂直自我复制) ---
+# 放入第 1 层 Skybox Hub 内的克隆模板物体名称（脚本会自动将其排除在场景切换菜单之外）
+CLONE_TEMPLATE_NAME=InRealm_SkyboxHub_Template

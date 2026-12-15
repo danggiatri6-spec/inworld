@@ -1,0 +1,6 @@
+# InRealm SL Rental Box Configuration Notecard
+# 将此 Notecard 命名为 inrealm_rental_config 并放入 Rental Box 物体内
+API_BASE=https://your-rental-api.example.com
+UNIT_CODE=SKY-101
+SHARED_SECRET=dev-sl-shared-secret
+HEARTBEAT_INTERVAL=60

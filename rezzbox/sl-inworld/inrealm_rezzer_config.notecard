@@ -1,0 +1,25 @@
+# InRealm Skybox Scene Rezzer Configuration Notecard
+# 将此 Notecard 命名为 inrealm_rezzer_config 放入 Rezz Box 物体内
+
+# Skybox 3D 感应范围（以 CENTER_OFFSET 为中心的半长/半宽/半高，单位：米）
+BOX_HALF_SIZE=<24.0, 24.0, 15.0>
+BOX_CENTER_OFFSET=<0.0, 0.0, 5.0>
+REZ_OFFSET=<0.0, 0.0, 0.5>
+REZ_ROT_DEG=<0.0, 0.0, 0.0>
+DEFAULT_SCENE=
+SCAN_INTERVAL=5.0
+DEREZ_DELAY=30.0
+AUTO_MODE=1
+ACCESS_MODE=all
+
+# === InRealm2 云端双向联动配置（留空则作为纯本地 Rezz Box 运行） ===
+# 后端公网 HTTPS 地址（例如 https://api.inrealm2.example.com）
+INREALM_API_BASE=
+# Owner 控制台生成的 Gateway Token（X-InRealm-Gateway）
+INREALM_GATEWAY_TOKEN=
+# 指定对应的 Region Binding ID（填 0 则按当前 Region Name + Parcel UUID 自动匹配）
+INREALM_BINDING_ID=0
+# 向云端轮询前端网页切换指令的间隔（秒）
+SYNC_INTERVAL=15.0
+# 是否随 Skybox 有人/无人自动启停云端 RegionBinding（0=仅同步场景，1=同时启停）
+AUTO_TOGGLE_BINDING=0
